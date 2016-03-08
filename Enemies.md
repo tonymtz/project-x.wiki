@@ -3,7 +3,6 @@ Walks thru the floor until collision with a wall *(tag#Ground)* then toggles its
 ```
 hp: 1
 speed: 2
-def: 1
 atk: 1
 ```
 
@@ -12,7 +11,6 @@ Stands and moves randomly. It walks until there's no more ground *(tag#Ground)* 
 ```
 hp: 2
 speed: 3
-def: 1
 atk: 2
 ```
 
@@ -21,7 +19,6 @@ This stands and change its facing to the player's position *(tag#Player)*. Shoot
 ```
 hp: 1
 speed: NA
-def: 1
 atk: 1
 ```
 
@@ -30,6 +27,5 @@ Walks randomly until there's no more ground *(tag#Ground)*. It hides when hit. T
 ```
 hp: NA
 speed: 1
-def: NA
 atk: 1
 ```
